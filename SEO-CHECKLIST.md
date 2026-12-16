@@ -38,7 +38,7 @@ This is what puts you on **Google Maps** and in the **"near me"** results box.
    - **Category:** Computer training institute *(primary)* + Educational institution *(secondary)*
    - **Address:** Laxmi Narayan Mandir Complex, Hirakud, Sambalpur, Odisha
    - **Phone:** +91 97760 17247
-   - **Website:** https://jackdebasish.github.io/computer-saksharata-mission/
+   - **Website:** https://csmhkd.in/
    - **Hours:** Mon–Sat 8:00 AM – 7:00 PM
    - **Description:** *(copy-paste)* "Computer Saksharata Mission is a Govt. Regd. & ISO 9001-2015
      certified computer institute in Hirakud, established in 2002. We offer affordable computer
@@ -57,16 +57,12 @@ Target: **10+ reviews in the first month**, then 2–3/month ongoing. Reply to E
 
 ---
 
-## 🟡 PART 3 — Google Search Console (do this week — 10 minutes)
+## ✅ PART 3 — Google Search Console (done)
 
-1. Go to **https://search.google.com/search-console** → **Add property** → **URL prefix** →
-   `https://jackdebasish.github.io/computer-saksharata-mission/`
-2. Verify via **HTML tag** method:
-   - Copy the meta tag Google gives you → tell me and I'll add it to the site (or add it yourself
-     inside `<head>`) → re-upload `index.html` → click **Verify**
-3. **Sitemaps** (left menu) → paste `sitemap.xml` → **Submit**
-4. **URL Inspection** → paste your homepage URL → **Request Indexing** (do this every time
-   you upload a new version)
+- Property for **https://csmhkd.in** is verified (verification files `google*.html` — do not delete).
+- `sitemap.xml` submitted on 16 Dec 2026.
+- After a big page change, use **URL Inspection** → paste the page URL → **Request Indexing**.
+- Check **Performance** weekly to see which searches show the site.
 
 ---
 
