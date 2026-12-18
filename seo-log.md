@@ -6,6 +6,21 @@ older entries are rolled into a monthly summary at the bottom.
 
 ## Daily detail
 
+### 2026-12-18 (day 2 after sitemap submission — site not yet in the search index: "csmhkd.in" query returns nothing for it)
+- computer institute in Hirakud — not in results (=). Above: SUIIT (wiki/suiit.ac.in), ITI Hirakud (targetstudy)
+- computer classes Hirakud — not in results (=). Above: OdishaBytes (Hindalco digital classroom), ITI Hirakud, Superprof, Nootech Computer Centre (github.io), Hirakud College
+- computer institute Sambalpur — not in results (=). Above: SUIIT, Silicon Institute Sambalpur, Shiksha/Careers360/Collegedunia lists
+- best computer institute Hirakud — not in results (=). Above: Hirakud College (CollegeDekho), ITI Hirakud, OS-CIT Junagarh (sites.google), Nootech
+- OS-CIT course Hirakud — not in results (=). Above: oscit.okcl.org, OS-CIT Junagarh/Digapahandi centres, Nootech
+- DCA course Hirakud — not in results (=). Above: OSOU, Careers360, IndiaMART DCA listings, Hirakud College
+- PGDCA Hirakud — not in results (=). Above: Hirakud Dam pages only (no local PGDCA competitor)
+- Tally classes Hirakud — not in results (=). Above: Hirakud Dam/Wikipedia pages only (no competitor)
+- ADCA course Sambalpur — not in results (=). Above: Careers360, Sambalpur district skill calendar
+- Computer Saksharata Mission — not in results (=). Above: Sarva/Rashtriya Computer Saksharta Mission franchises (IndiaMART, Forefind)
+- On-page: 17 public pages pass (titles 45–60, descriptions 97–159, one h1, canonical, OG/Twitter, valid JSON-LD, sitemap complete, robots OK; certificate/marksheet noindex & out of sitemap). Gap: about/admission/contact h1s were generic ("About Us", "Admission", "Contact Us").
+- Changes: h1s → "About Computer Saksharata Mission, Hirakud", "Admission – Computer Courses in Hirakud", "Contact Our Computer Institute in Hirakud"; sitemap lastmod updated for those 3 pages.
+- Off-site advice given: (1) JustDial + Sulekha listings with identical name/address/phone and website https://csmhkd.in; (2) WhatsApp Business profile + YouTube channel linking to the website.
+
 ### 2026-12-17 (day 1 after sitemap submission — no change, indexing not expected yet)
 - computer institute in Hirakud — not in results (=). Above: SUIIT (wiki/suiit.ac.in), ITI Hirakud (targetstudy)
 - computer classes Hirakud — not in results (=). Above: OdishaBytes (Hindalco digital classroom), ITI Hirakud, Nootech Computer Centre (github.io), Hirakud College
